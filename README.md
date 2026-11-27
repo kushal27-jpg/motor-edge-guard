@@ -1,8 +1,8 @@
-# motor-edge-guard
+# TripCore V1
 
 **Edge-Based Motor Protection & IoT Diagnostic System**
 
-Motor Edge Guard is an embedded protection and IoT diagnostic prototype designed for induction motors and agricultural borewell pumps.
+TripCore V1 is an embedded protection and IoT diagnostic prototype designed for induction motors and agricultural borewell pumps.
 
 The system uses an ESP32 microcontroller and a non-invasive SCT-013 current sensor to monitor motor current locally, identify abnormal operating conditions, and disconnect power through a solid-state relay.
 
